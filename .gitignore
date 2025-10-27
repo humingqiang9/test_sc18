@@ -1,31 +1,8 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
+# Dependency packages
+packages-microsoft-prod.deb
 
-# Dependencies
-.julia/
-.julia-*/
-deps/
-dist/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
