@@ -1,23 +1,5 @@
 ```
-# Compiled and build artifacts
-*.php~
-*.php.bak
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# PowerShell script backup/swap files
+*.ps1~
+*~
 ```
