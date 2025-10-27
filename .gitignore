@@ -1,3 +1,4 @@
 ```
-# SQL query files - assuming this is a source file, no need to ignore
+# XML files (temporary/build artifacts)
+*.xml
 ```
