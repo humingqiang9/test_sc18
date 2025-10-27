@@ -1,5 +1,1 @@
-(car.dart is a source file, so no .gitignore content needed)
-
-```dart
-
-```
+Nothing to output - the change list contains only a source code file (.hs) and no build artifacts, dependencies, or temp files that need to be ignored.
