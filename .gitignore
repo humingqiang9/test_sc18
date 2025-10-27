@@ -1,41 +1,22 @@
 ```
 # Compiled and build artifacts
-*.vcd
-*.vvp
-*.bin
-*.out
-*.obj
-*.o
+*.pl~
 
-# Dependencies and build directories
-build/
-dist/
-*.so
-*.dll
-*.a
+# Environment
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage and testing
-coverage/
-htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Backup files
+*~
+\#*\#
 ```
