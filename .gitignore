@@ -1,32 +1,22 @@
 ```
 # Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
+*.beam
+*.app
+*.ez
+ebin/
+_build/
 # Dependencies
-.julia/
-.julia-*/
-deps/
-dist/
-build/
-
+rebar3/
+erl_crash.dump
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+# Editors
+.vscode/
+.idea/
 ```
