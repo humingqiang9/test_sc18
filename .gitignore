@@ -1,4 +1,173 @@
 ```
 # Compiled and build artifacts
-*.cs
+*.class
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+target/
+lib/
+project/target/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Package manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.gitattributes
+*.sublime-workspace
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Scala
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+target/
+lib_managed/
+src_managed/
+project/project/
+*.sbt
+*.sbt.global
+*.sbt.bak
+*.backup
+*.tmp
+*.log
+*.ivy
+*.ivy2
+*.cache
+.DS_Store
+.scala_history
+*.class
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*~
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+dist/
+out/
+target/
+tmp/
+temp/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.conda/
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+*.env
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Package managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Scala specific
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+target/
+lib_managed/
+src_managed/
+project/project/
+*.sbt
+*.sbt.global
+*.sbt.bak
+*.backup
+*.tmp
+*.log
+*.ivy
+*.ivy2
+*.cache
+.DS_Store
+.scala_history
 ```
