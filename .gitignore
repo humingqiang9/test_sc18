@@ -1,11 +1,15 @@
 ```
-# Temp files
-*.tmp
-
-# Makefile temp files
-Makefile_*.tmp
-Makefile_*~
-
-# Backup files
-*~
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
