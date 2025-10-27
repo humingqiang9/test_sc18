@@ -1,11 +1,9 @@
 ```
-# Temp files
-*.tmp
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Makefile temp files
-Makefile_*.tmp
-Makefile_*~
-
-# Backup files
-*~
+# Configuration files with sensitive data
+*config*.ini
 ```
