@@ -1,0 +1,23 @@
+# Конфигурация приложения
+title = "Конфигурация приложения"
+
+[server]
+host = "localhost"
+port = 8080
+timeout = 30
+
+[database]
+name = "myapp_db"
+host = "localhost"
+port = 5432
+username = "user"
+password = "password"
+
+[logging]
+level = "info"
+file = "app.log"
+
+[features]
+debug_mode = false
+enable_cache = true
+max_connections = 100
