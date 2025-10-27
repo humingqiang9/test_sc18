@@ -1,44 +1,33 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+*.nims
+*.nimcache/
+*.out
 *.o
 *.obj
-*.class
-*.exe
-*.dll
-*.so
 *.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
+*.so
+*.dll
+*.exe
 *.log
 *.tmp
 *.swp
 *.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+.vscode/
+.idea/
+.nimble/
+nimcache/
+build/
+dist/
+target/
+.venv/
+venv/
+__pycache__/
+node_modules/
+.env
+.env.local
+.env.*
+*.env.*
 *.zip
 *.gz
 *.tar
@@ -61,4 +50,15 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.gradle/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webm
