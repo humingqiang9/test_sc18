@@ -1,23 +1,37 @@
-```
-# Compiled files
-*.pyc
-*.pp
+```powershell
+# PowerShell modules and profiles
+Modules/
+Profile.ps1
+Microsoft.PowerShell_profile.ps1
 
-# Cache directories
-__pycache__/
-*.pycache/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
+*.log
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*~
 ```
+
+Wait, let me reconsider this. The added files are just PowerShell scripts (.ps1 files), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that would require ignoring.
+
+Actually, since only .ps1 files were added (which are source code files) and no build artifacts, dependencies, or temp files were included in the changes, the .gitignore should remain empty.
+
+(empty — output nothing)
