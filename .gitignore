@@ -1,31 +1,35 @@
-```
-# VBA files
-*.vba
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+target/
 
-# Backup files
-*.bak
-*.~*
-*~
+# Dependencies
+Cargo.lock
+**/target/
 
-# Temporary files
-*.tmp
-*.temp
-
-# Log files
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
+
+# Rust-specific
+**/Cargo.lock
+**/target/
 ```
