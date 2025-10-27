@@ -1,16 +1,45 @@
 ```
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Docker-related
+Dockerfile*
+
+# Compiled and build artifacts
 *.pyc
 __pycache__/
-*.class
-*.jar
-*.war
+*.o
+*.obj
+*.out
+dist/
+build/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -33,29 +62,4 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-Thumbs.db
-.DS_Store
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-dist/
-build/
-target/
-.gradle/
-julia-*/
-zig*/
 ```
