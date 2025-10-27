@@ -1,18 +1,23 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+```
+# Compiled and build artifacts
+*.php~
+*.php.bak
+*.log
+*.tmp
+*.swp
 
-# Other files and folders
-.settings/
+# Environment
+.env
+.env.local
+.env.*
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# System files
+.DS_Store
+Thumbs.db
+```
