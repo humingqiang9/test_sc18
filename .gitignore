@@ -1,8 +1,1 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Test files
-*.pyc
-```
+Nothing should be ignored based on the provided file changes. The added file 'me8nfi7ko6.py' is a source code file that should be tracked in version control.
