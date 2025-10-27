@@ -1,5 +1,34 @@
-(car.dart is a source file, so no .gitignore content needed)
+```
+# Node.js/JavaScript build artifacts
+*.js.map
+*.min.js
+*.bundle.js
 
-```dart
+# Dependencies
+node_modules/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and test reports
+coverage/
+.nyc_output/
+*.lcov
+*.log
+
+# Build directories
+dist/
+build/
+out/
 ```
