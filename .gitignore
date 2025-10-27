@@ -1,4 +1,25 @@
+```r
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.RData.save
+*.rds
+*.Rds
+*.Rbuildignore
+
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# Temporary files
+*.tmp
+*.temp
+*~
 ```
-# Configuration files
-*.toml
 ```
