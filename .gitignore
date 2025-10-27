@@ -1,22 +1,7 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
-# Dependencies
-rebar3/
-erl_crash.dump
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
 ```
