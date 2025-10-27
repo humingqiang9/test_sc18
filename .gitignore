@@ -1,12 +1,38 @@
 ```
 # Compiled and build artifacts
-*.pyc
+*.v~
+*.vcd
+*.fst
+*.log
+*.tmp
+
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
 __pycache__/
+*.pyc
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+build/
+dist/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -17,8 +43,12 @@ __pycache__/
 .vscode/
 .idea/
 
-# VBA files temp/backup
-*.bak
-*.tmp
-*.~*
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
