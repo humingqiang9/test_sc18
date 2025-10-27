@@ -1,25 +1,32 @@
-```r
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-*.RData.save
-*.rds
-*.Rds
-*.Rbuildignore
-
-# Plots and generated images
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.svg
-
-# Temporary files
-*.tmp
-*.temp
-*~
 ```
+# Compiled files
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.ali
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
