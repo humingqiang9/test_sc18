@@ -1,11 +1,28 @@
 ```
-# Temp files
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.zig-cache/
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
 
-# Makefile temp files
-Makefile_*.tmp
-Makefile_*~
+# Editors
+.vscode/
+.idea/
 
-# Backup files
-*~
+# Environment
+.env
+.env.local
+*.env.*
 ```
