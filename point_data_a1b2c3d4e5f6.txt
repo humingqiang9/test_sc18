@@ -1,0 +1,4 @@
+Point coordinates:
+x: 3.5
+y: 4.2
+Distance from origin: 5.467175
