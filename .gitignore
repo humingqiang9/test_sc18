@@ -1,1 +1,28 @@
-Nothing to ignore - the added file 'e7e0cif7mv.py' is a source code file and should not be added to .gitignore.
+```
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.out
+
+# Dependencies and build directories
+build/
+dist/
+*.dylib
+*.so
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
