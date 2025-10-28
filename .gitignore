@@ -1,1 +1,48 @@
-Nothing should be ignored based on the provided file changes. The added files (`api_script.py` and `mjksgjol31.py`) are Python source files, which should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
+```
+# Temporary files
+*.tmp
+temp_*
+
+# HTML files (if they are generated)
+*.html
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
+```
