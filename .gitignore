@@ -1,11 +1,1 @@
-```
-# Temp files
-*.tmp
-
-# Makefile temp files
-Makefile_*.tmp
-Makefile_*~
-
-# Backup files
-*~
-```
+Nothing should be ignored based on the provided file changes. The added file `lambda_m1he59wmar.py` is a source code file that should be tracked in version control.
