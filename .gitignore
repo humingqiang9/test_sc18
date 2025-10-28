@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a Go source file (.go) which should not be ignored.
+Nothing should be ignored based on the provided file changes. The added file `word_freq_counter.pl` is a Perl source code file that should be tracked in version control.
