@@ -1,0 +1,56 @@
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+
+class BinaryClassifier(nn.Module):
+    """
+    A simple neural network for binary classification.
+    """
+    def __init__(self, input_size, hidden_size1=64, hidden_size2=32, dropout_rate=0.2):
+        super(BinaryClassifier, self).__init__()
+        
+        # Define the layers
+        self.fc1 = nn.Linear(input_size, hidden_size1)
+        self.fc2 = nn.Linear(hidden_size1, hidden_size2)
+        self.fc3 = nn.Linear(hidden_size2, 1)  # Output layer for binary classification
+        
+        # Dropout for regularization
+        self.dropout = nn.Dropout(dropout_rate)
+        
+        # Batch normalization
+        self.bn1 = nn.BatchNorm1d(hidden_size1)
+        self.bn2 = nn.BatchNorm1d(hidden_size2)
+        
+    def forward(self, x):
+        # First hidden layer with ReLU activation and batch normalization
+        x = F.relu(self.bn1(self.fc1(x)))
+        x = self.dropout(x)
+        
+        # Second hidden layer with ReLU activation and batch normalization
+        x = F.relu(self.bn2(self.fc2(x)))
+        x = self.dropout(x)
+        
+        # Output layer with sigmoid activation for binary classification
+        x = torch.sigmoid(self.fc3(x))
+        
+        return x
+
+# Example usage:
+if __name__ == "__main__":
+    # Define model with input size of 10 features
+    model = BinaryClassifier(input_size=10)
+    
+    # Create a sample input tensor (batch_size=5, input_size=10)
+    sample_input = torch.randn(5, 10)
+    
+    # Forward pass
+    output = model(sample_input)
+    
+    print(f"Model architecture:\n{model}")
+    print(f"Input shape: {sample_input.shape}")
+    print(f"Output shape: {output.shape}")
+    print(f"Output values (probabilities): {output.flatten()}")
+    
+    # Test that outputs are between 0 and 1 (as expected for sigmoid)
+    assert torch.all(output >= 0) and torch.all(output <= 1), "Output should be between 0 and 1"
+    print("Model output validation passed!")
