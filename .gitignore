@@ -1,27 +1,44 @@
-```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-*.julia/
-
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+*.dvi
+*.ps
+*.backup
+*.bak
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-```
+*.thm
+*.idx
+*.ilg
+*.ind
+*.out
+*.nav
+*.snm
+*.vrb
+*.class
+*.sty
+*.bst
+*.cfg
+*.def
+*.fdd
+*.loa
+*.lol
+*.lop
+*.los
+*.ltx
+*.mkii
+*.mkiv
+*.tex.backup
+*~
+.gitignore
+.DS_Store
+Thumbs.db
