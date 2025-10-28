@@ -1,11 +1,1 @@
-```
-# Temp files
-*.tmp
-
-# Makefile temp files
-Makefile_*.tmp
-Makefile_*~
-
-# Backup files
-*~
-```
+Nothing to output - the added files are both Python source files (.py) which should not be ignored according to the rules.
