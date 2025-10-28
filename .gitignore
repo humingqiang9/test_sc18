@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a source code file (.py) and no build artifacts, dependencies, or temp files that need to be ignored.
+Nothing to output - the added file 'number_processor.fsx' is a source code file (.fsx is a F# script file) and no build artifacts, dependencies, or temporary files are present in the changes.
