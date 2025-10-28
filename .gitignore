@@ -1,1 +1,13 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Swift source file (MyRandomViewController.swift) which should not be ignored.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vim/
+*.swp
+*.swo
+```
