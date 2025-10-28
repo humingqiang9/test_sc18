@@ -1,35 +1,25 @@
-```rust
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-target/
-
-# Dependencies
-Cargo.lock
-**/target/
-
+```
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Rust-specific
-**/Cargo.lock
-**/target/
+# Editors
+.vscode/
+.idea/
+
+# Perl-specific
+*.pl~
+*.plx~
+perl-*/.build/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
 ```
