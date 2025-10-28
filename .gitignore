@@ -1,4 +1,51 @@
 ```
-# System files
-*.ps1
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.log
+*.ilk
+*.pdb
+*.ipch
+*.iobj
+*.ipdb
+*.tlog
+*.exp
+*.lib
+*.metagen
+*.wrn
+*.xml
+*.cache
+*.dotsettings
+*.pidb
+*.csproj.CoreCompileInputs.cache
+*.csproj.AssemblyReference.cache
+
+# Dependencies
+packages/
+bin/
+obj/
+out/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vs/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
 ```
