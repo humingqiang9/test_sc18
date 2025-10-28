@@ -1,1 +1,17 @@
-Nothing should be ignored based on the provided file changes, as they are all Python source files (.py) which are legitimate code files to track in version control.
+```
+# Puppet files
+*.pp
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
