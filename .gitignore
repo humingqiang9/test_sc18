@@ -1,47 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.class
-*.pyc
-__pycache__/
-*.swiftmodule
-*.sib
-*.dSYM/
+(data-fetch-service_9374.ts is a source file, not a build artifact or dependency, so no .gitignore rules needed)
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+```ts
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
-.gradle/
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
 ```
