@@ -1,8 +1,1 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Test files
-*.pyc
-```
+Nothing should be ignored since the added file 'reverse_list_function.ex' is a source code file (.ex extension, likely Elixir) and there are no build artifacts, dependencies, or temporary files in the changes.
