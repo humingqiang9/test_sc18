@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes. The added file `lambda_m1he59wmar.py` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+.sass-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Crystal-specific
+.crystal/
+```
