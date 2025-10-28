@@ -1,1 +1,26 @@
-Nothing to output - the change list contains only a Ruby source file (.rb) which should not be ignored.
+```
+# Compiled and build artifacts
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.user
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+[Bb]in/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]uild/
+[Bb]inaries/
+```
