@@ -1,30 +1,5 @@
-```php
-# PHP compiled files
-*.php~
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*~
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-vendor/
-composer.lock
-
-# Build artifacts
-build/
-dist/
+```bash
+# Temporary shell scripts
+*.sh.swp
+*.sh~
 ```
