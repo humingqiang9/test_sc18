@@ -1,30 +1,16 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
+*.dart.js
+*.dart.js.map
+*.part.js
+*.part.js.map
+build/
+.dart_tool/
+.pub/
+packages/
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
+*.un~
+.DS_Store
+Thumbs.db
 ```
