@@ -1,3 +1,5 @@
-(multiplication_table.nim is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
-
-(empty — output nothing)
+```
+# CI/CD
+.gitlab-ci.yml
+*.yml
+```
