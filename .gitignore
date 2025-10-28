@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a Ruby source file (.rb) which should not be ignored.
+Nothing should be ignored since the only added file is `hello_world.adb` which is a source code file.
