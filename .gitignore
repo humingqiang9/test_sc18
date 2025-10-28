@@ -1,12 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-.temp_*
-
-# Database files
-*.sql
-
-# Logs
-*.log
+# Compiled and build artifacts
+*.ex
 ```
