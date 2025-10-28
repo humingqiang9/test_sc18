@@ -1,15 +1,30 @@
-```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
+```fsharp
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.o
+*.obj
 *.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.pdb
+*.dll.config
+*.exe.config
+# Dependencies
+packages/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vs/
+.vscode/
+.idea/
+# OS generated files
+.DS_Store
+Thumbs.db
+# F# specific
+__pycache__/
+*.fsi
+*.fsx
+*.fsscript
 ```
