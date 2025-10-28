@@ -1,13 +1,5 @@
-```
-# Compiled and build artifacts
-*.pl~
+(book_a1b2.json is a source/config file, not a build artifact or dependency, so no .gitignore rules needed)
 
-# Logs and temp files
-*.tmp
-*.log
+```json
 
-# Editors
-.vim/
-*.swp
-*.swo
 ```
