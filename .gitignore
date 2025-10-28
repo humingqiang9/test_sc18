@@ -1,7 +1,32 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Dependency directories
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts (if any source files are built)
 *.o
 *.obj
 *.out
@@ -9,44 +34,14 @@ __pycache__/
 *.dll
 *.so
 *.a
-*.class
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-.mypy_cache/
-.pytest_cache/
+# Python-specific (if Python files are detected in the project)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+.eggs/
 
 # Compressed files
 *.zip
@@ -71,4 +66,5 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
 ```
