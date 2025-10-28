@@ -1,15 +1,14 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.asm
-
-# Logs and temp files
+*.aux
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.run.xml
+*.out
 ```
