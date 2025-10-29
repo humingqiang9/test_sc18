@@ -1,4 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single source file (Loginc8c2fb3e.vue) without any build artifacts, dependencies, or temporary files.
