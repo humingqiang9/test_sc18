@@ -1,45 +1,5 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+(tasks_list.md is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+```markdown
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-MANIFEST
 ```
