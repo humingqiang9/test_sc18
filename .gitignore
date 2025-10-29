@@ -1,1 +1,4 @@
-Nothing to output - the change list contains only a single C# source file (.cs) which should not be ignored.
+```
+# Compiled and build artifacts
+*.f
+```
