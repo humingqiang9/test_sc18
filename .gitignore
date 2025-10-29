@@ -1,1 +1,3 @@
-Nothing needs to be added to .gitignore for this change list. The added file `find_email.pl` is a Perl source code file which should be tracked in version control.
+```
+*.json
+```
