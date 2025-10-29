@@ -1,1 +1,13 @@
-Nothing to output - the added file 'RandomStudentClass.java' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.m~
+
+# Backup files
+*~
+
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
+*.p
+```
