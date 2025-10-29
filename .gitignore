@@ -1,11 +1,11 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.groovy.class
+*.class
 
-# Assembly-specific
-*.asm~
+# Dependencies
+.gradle/
+build/
 
 # Logs and temp files
 *.log
