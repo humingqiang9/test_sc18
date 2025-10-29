@@ -1,22 +1,4 @@
 ```
-# Compiled and build artifacts
-*.cr
-
-# Dependencies
-.julia/
-julia-*/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Temporary files
+tmp.*.pl
 ```
