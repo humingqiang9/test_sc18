@@ -1,93 +1,25 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.zip
-*.tar
-*.gz
-*.tar.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.obj
+# System files
+.DS_Store
+Thumbs.db
 
-# Dependencies
-libs/
-kotlinc/
-
-# Build directories
-build/
-dist/
-target/
-.gradle/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/modules/
 *.swo
-*.swp
 
-# Kotlin/Java
-*.iml
-*.ipr
-*.iws
-*.class
-*.clazz
-*.jar
-*.war
-*.ear
+# Compressed files
 *.zip
-*.tar
 *.gz
-*.tar.gz
+*.tar
 *.tgz
 *.bz2
 *.xz
@@ -103,12 +35,11 @@ coverage.xml
 *.Z
 *.lz
 *.lzo
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-.DS_Store
-Thumbs.db
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# This appears to be a domain/file that should not be tracked
+hubj67g643.ml
 ```
