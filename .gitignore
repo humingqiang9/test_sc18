@@ -1,7 +1,1 @@
-```
-# SQL query files (if they are auto-generated)
-*.sql
-
-# If these are temporary/query cache files, ignore them
-query_*.sql
-```
+Nothing should be ignored based on the provided file changes. The added file `LNlE9ux6.yml` is a YAML configuration file which should typically be tracked in version control.
