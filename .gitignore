@@ -1,69 +1,8 @@
-```ocaml
-# OCaml build artifacts
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.cmxs
-*.exe
-*.out
-*.o
-*.a
-*.so
-*.dll
-*.dylib
-
-# OCaml build directories
-_dbuild/
-_build/
-*.install
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+```
+# Temporary files
 *.tmp
-
-# System files
-.DS_Store
-Thumbs.db
+tmp*.ps1
 
 # Logs
 *.log
-
-# Coverage and testing
-_coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Virtual environments (if any Python dependencies)
-.venv/
-venv/
-__pycache__/
-
-# Node modules (if any JS dependencies)
-node_modules/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
 ```
