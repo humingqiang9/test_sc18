@@ -1,28 +1,22 @@
 ```
-# Environment and config files
-.env
-.env.local
-.env.*
-
-# User data files
-user_data_*.json
-
 # Compiled and build artifacts
-target/
-Cargo.lock
+*.cr
 
 # Dependencies
-vendor/
+.julia/
+julia-*/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
