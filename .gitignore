@@ -1,23 +1,7 @@
 ```
-# Compiled files
-*.pyc
-*.pp
-
-# Cache directories
-__pycache__/
-*.pycache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
 ```
