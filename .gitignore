@@ -1,1 +1,29 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'M64scY9jsY.lua' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.nimble
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.o
+*.obj
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
