@@ -4,12 +4,11 @@
 __pycache__/
 *.o
 *.obj
-*.out
 
 # Dependencies
 .venv/
 venv/
-__pycache__/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -25,23 +24,9 @@ __pycache__/
 .vscode/
 .idea/
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.so
-.PyInstaller/
-.pytest_cache/
-.mypy_cache/
+# Test files (if they follow common patterns)
+*.py~test
+*.py~tests
+test_*.py
+tests/
 ```
