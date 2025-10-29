@@ -1,5 +1,39 @@
-(data-fetch-service_9374.ts is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.out
 
-```ts
+# Dependencies
+_dbuild/
+.opam/
+esy.lock/
 
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
+*.backup
+*.~
+.DS_Store
 ```
