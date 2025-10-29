@@ -1,44 +1,20 @@
-# LaTeX build artifacts
-*.aux
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+*.jl.cov
+*.jl.mem
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-*.dvi
-*.ps
-*.backup
-*.bak
 *.tmp
-*.thm
-*.idx
-*.ilg
-*.ind
-*.out
-*.nav
-*.snm
-*.vrb
-*.class
-*.sty
-*.bst
-*.cfg
-*.def
-*.fdd
-*.loa
-*.lol
-*.lop
-*.los
-*.ltx
-*.mkii
-*.mkiv
-*.tex.backup
-*~
-.gitignore
-.DS_Store
-Thumbs.db
+*.swp
+
+# Editors
+.julia_scratch/
+```
