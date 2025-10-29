@@ -1,23 +1,23 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.log
+# VBA specific
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbp
+*.dsr
+
+# General temp files
 *.tmp
+*.temp
+*.log
 
-# Simulation and synthesis outputs
-sim/
-syn/
-work/
-*.out
-*.bin
-*.bit
-*.sof
-*.pof
-*.jed
-*.svf
+# Backup files
+*~
+*.bak
+*.old
 
-# IDE and editor files
+# Editor files
 .vscode/
 .idea/
 *.swp
@@ -26,9 +26,4 @@ work/
 # System files
 .DS_Store
 Thumbs.db
-
-# Environment and config
-.env
-.env.local
-*.env.*
 ```
