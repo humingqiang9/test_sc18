@@ -1,0 +1,46 @@
+service: nodejs-lambda-service
+
+frameworkVersion: '3'
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  region: us-east-1
+  iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - lambda:InvokeFunction
+          Resource: "*"
+
+functions:
+  hello:
+    handler: handler.hello
+    events:
+      - http:
+          path: hello
+          method: get
+      - http:
+          path: world
+          method: get
+
+  # Additional example function
+  goodbye:
+    handler: handler.goodbye
+    events:
+      - http:
+          path: goodbye
+          method: post
+
+# Optional: specify which files/folders to include in deployment
+package:
+  include:
+    - handler.js
+  exclude:
+    - node_modules/**
+    - .git/**
+
+# Plugins if needed
+plugins:
+  - serverless-offline  # For local development
