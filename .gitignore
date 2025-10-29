@@ -1,15 +1,29 @@
 ```
-# System files
-Thumbs.db
-.DS_Store
+# Compiled files
+*.class
 
-# Logs
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*.temp
+*.swp
 
-# PowerShell
-*.ps1
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+target/
 ```
