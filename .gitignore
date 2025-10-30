@@ -1,15 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing to output - the added file 'acnplznilm.ts' is a source code file (.ts extension) and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
