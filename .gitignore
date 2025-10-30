@@ -1,32 +1,4 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
-
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
-cabal-dev/
-*.cabal.project.local
-cabal.project.local~
-
-# Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*~
-
-# Other common ignores
-.DS_Store
-Thumbs.db
+tmp.*
 ```
