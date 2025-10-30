@@ -1,0 +1,58 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+# Source directory
+SRCDIR = src
+# Build directory
+BUILDDIR = build
+# Test directory
+TESTDIR = test
+# Source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+# Object files
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+# Executable name
+TARGET = myapp
+# Test executable name
+TEST_TARGET = test_$(TARGET)
+
+# Default target
+all: build
+
+# Build target - compiles the main application
+build: $(TARGET)
+	@echo "Build completed successfully!"
+
+# Link the executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+	@echo "Linking complete!"
+
+# Compile source files into object files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target - compiles and runs tests
+test: $(TEST_TARGET)
+	@echo "Running tests..."
+	./$(TEST_TARGET)
+
+# Build test executable (assuming test files are in test directory)
+$(TEST_TARGET): $(OBJECTS) $(wildcard $(TESTDIR)/*.cpp)
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) $(OBJECTS) $(TESTDIR)/*.cpp -o $(TEST_TARGET)
+
+# Clean target - removes build artifacts
+clean:
+	@echo "Cleaning build artifacts..."
+	-rm -rf $(BUILDDIR)
+	-rm -f $(TARGET)
+	-rm -f $(TEST_TARGET)
+	@echo "Clean completed!"
+
+# Phony targets
+.PHONY: all build test clean
