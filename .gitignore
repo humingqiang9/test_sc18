@@ -1,1 +1,60 @@
-Nothing to output - the added file 'RandomController.cs' is a source code file and should not be ignored. The change list contains only source files and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+
+# Compiled files
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Testing
+.nyc_output/
+coverage/
+*.gcov
+*.lcov
+*.profdata
+
+# Angular specific
+.angular/
+dist/
+tmp/
+```
