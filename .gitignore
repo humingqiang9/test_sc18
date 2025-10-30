@@ -1,28 +1,29 @@
 ```
-# Compiled files
-*.mex*
-*.o
-*.obj
-*.out
+# VBA specific ignores
+*.vba~
+*.bak
+*.tmp
 
-# Dependencies and build directories
-build/
-dist/
-*.dylib
-*.so
-*.dll
-
-# Logs and temp files
-*.log
+# General temp files
 *.tmp
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
