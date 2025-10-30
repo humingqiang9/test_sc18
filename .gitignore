@@ -1,7 +1,43 @@
 ```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jlcov
+*.jlprof
+
+# Build artifacts
+build/
+dist/
+lib/
+deps/
+
+# Environment and cache
+.julia/
+.JuliaFormatter.toml
+.JuliaLints.toml
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
