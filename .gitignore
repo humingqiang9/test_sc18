@@ -1,5 +1,8 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
 *.o
 *.obj
 *.exe
@@ -12,27 +15,40 @@
 node_modules/
 venv/
 .venv/
-__pycache__/
+pip-wheel-metadata/
+*.egg-info/
 dist/
 build/
 target/
 .gradle/
+.cargo/
+Cargo.lock
+go.mod
+go.sum
+.yarn/
+pdm-*
+poetry.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+*.bak
+*.backup
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+.envrc
 
 # Editors
 .vscode/
 .idea/
-
-# System files
+*.swp
+*.swo
+*~
 .DS_Store
 Thumbs.db
 
@@ -40,6 +56,28 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+*.coverage
+
+# Testing
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+coverage-final.json
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage/
+.rake_tasks
+.rbx/
+.travis.yml
+*.gemspec
+Gemfile.lock
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
 
 # Compressed files
 *.zip
@@ -60,4 +98,8 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
