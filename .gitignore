@@ -1,16 +1,1 @@
-```
-# Compiled files
-*.class
-
-# Dependencies
-target/
-.libs/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing needs to be added to .gitignore for this change list. The file 'ancestry_rules.pl' is a Perl source file that should be tracked in version control.
