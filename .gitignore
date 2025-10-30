@@ -1,8 +1,1 @@
-```
-# Temporary files
-*.tmp
-tmp*.ps1
-
-# Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes. The added file 'instancias.hcl' appears to be a source/configuration file that should be tracked in version control.
