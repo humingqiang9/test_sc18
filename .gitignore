@@ -1,1 +1,34 @@
-Nothing should be ignored based on the provided file changes. The added files are a Python script, an OpenCV script, and a JPG image file, which are all legitimate project files that should be tracked in version control.
+```
+# Compiled files
+*.dart.js
+*.dart.dill
+*.so
+*.dylib
+*.dll
+
+# Build outputs
+build/
+.dart_tool/
+
+# Dependencies
+pubspec.lock
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+```
