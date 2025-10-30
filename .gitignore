@@ -1,23 +1,38 @@
 ```
-# Compiled and build artifacts
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.RData
+*.Rds
+*.rds
+*.Rout
+*.Rcheck/
+*.so
+*.dll
 *.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
+*.a
+*.dylib
+*~
+*.swp
+*.swo
 *.log
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
+# Dependencies
+library/
+# If using packrat
+packrat/lib/
+packrat/src/
+packrat/packrat.opts
+# If using renv
+renv/library/
+renv/activate.R
+renv/settings.json
+.renv/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
