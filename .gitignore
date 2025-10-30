@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file '82nh0tstkx.py' is a source code file that should be tracked in the repository.
+Nothing to ignore - the added files are all Perl source code files (.pl) which should be tracked in version control.
