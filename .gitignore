@@ -1,5 +1,1 @@
-(book.xml is a source/config file, so no ignores needed)
-
-```gitignore
-
-```
+Nothing to ignore - the change list contains only a source code file (.lua) without any build artifacts, dependencies, or temporary files.
