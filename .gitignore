@@ -1,1 +1,33 @@
-Nothing to output - the change list contains only a source code file (.py) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.Rout
+*.Rcheck/
+*.o
+*.so
+*.dll
+*.dylib
+*.zip
+
+# Dependencies
+renv/
+packrat/
+lib/
+library/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.Rprofile
+.Renviron
+
+# Editors
+.vscode/
+.idea/
+```
