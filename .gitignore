@@ -1,27 +1,13 @@
-```
-# Compiled files
-*.mex*
-*.o
-*.obj
-*.out
-
-# Dependencies and build directories
-build/
-dist/
-*.dylib
-*.so
-*.dll
-
-# Logs and temp files
-*.log
+```bash
+# Temporary shell scripts
+*.sh.swp
+*.sh~
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
+# Log files
+*.log
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
