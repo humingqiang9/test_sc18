@@ -1,3 +1,10 @@
 ```
-math_module_1761803880.ml
+node_modules/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
 ```
