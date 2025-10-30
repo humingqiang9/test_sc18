@@ -1,1 +1,19 @@
-Nothing should be ignored since the only change is adding a source code file (.adb) without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.exs
+*.beam
+*.ez
+# Dependencies
+deps/
+_build/
+# Logs and temp files
+*.log
+*.tmp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+```
