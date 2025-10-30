@@ -1,1 +1,42 @@
-Nothing to output - the change list contains only a source code file (.adb) which should not be ignored.
+```
+# Puppet-related ignores
+*.pp.bak
+*.rb.bak
+.r10k-cache/
+.puppet-lint-cache
+.rubocop-cache/
+
+# General ignores
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+```
