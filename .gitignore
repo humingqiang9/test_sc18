@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'M64scY9jsY.lua' is a source code file that should be tracked in version control.
+Nothing should be ignored since the added files are both `.groovy` source files, which are legitimate source code files and not build artifacts, dependencies, or temporary files.
