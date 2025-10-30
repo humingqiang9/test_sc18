@@ -1,15 +1,13 @@
 ```
-# Temporary files
+# Configuration files
+*.yaml
+*.yml
+
+# Environment and temporary files
+.env
+.env.local
 *.tmp
-*~
-
-# Backup files
-*.bak
-*.backup
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.log
 
 # Editor/IDE files
 .vscode/
@@ -17,39 +15,23 @@ Thumbs.db
 *.swp
 *.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependencies
+# Dependencies and build artifacts
 node_modules/
-venv/
-.venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Distribution and build directories
+*.pyc
+*.pyo
+*.pyd
 dist/
 build/
-coverage/
-htmlcov/
-*.egg-info/
+target/
+.venv/
+venv/
+.env.d/
+.envs/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
