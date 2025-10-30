@@ -1,0 +1,14 @@
+---
+# Variables definidas en un archivo separado
+app_name: "MyAnsibleApp"
+version: "1.0.0"
+environment: "development"
+database_url: "localhost:5432"
+features:
+  - feature1
+  - feature2
+  - feature3
+settings:
+  debug: true
+  max_connections: 100
+  timeout: 30
