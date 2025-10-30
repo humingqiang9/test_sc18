@@ -1,0 +1,8 @@
+---
+# Handler para reiniciar um serviço
+- name: Restart service
+  become: yes
+  systemd:
+    name: "{{ service_name | default('httpd') }}"
+    state: restarted
+  listen: "restart service"
