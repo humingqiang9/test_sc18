@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for these changes. The added files (generate_powershell_userinfo.py and ns0boyfwuh.ps1) are source code files that should be tracked in version control.
+Nothing needs to be added to .gitignore for this change list. The only file added is `grandparent_relations.pl` which appears to be a source code file (Prolog file) and should not be ignored.
