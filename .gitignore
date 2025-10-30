@@ -1,23 +1,44 @@
-```
-# Environment files
-.env
-.env.local
+```yaml
+# Configuration and data files
+*.yaml
+*.yml
+*.json
+*.env
+*.env.local
 *.env.*
 
-# Logs
-*.log
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Temporary files
+# Logs and temporary files
+*.log
 *.tmp
 *.swp
+*.swo
+*.out
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
