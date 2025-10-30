@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file `LNlE9ux6.yml` is a YAML configuration file which should typically be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
