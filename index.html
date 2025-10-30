@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Manipulação de DOM</title>
+</head>
+<body>
+    <h1>Exemplo de Manipulação de DOM</h1>
+    <p>Este é um parágrafo original que será alterado pelo script.</p>
+    <button id="changeTextBtn">Alterar Texto e Salvar</button>
+    
+    <script src="dom_manipulation_script.js"></script>
+    <script>
+        // Adiciona evento ao botão para demonstrar a funcionalidade
+        document.getElementById('changeTextBtn').addEventListener('click', function() {
+            // Alterar o texto de um elemento
+            const elementChanged = changeElementText('p', 'Texto alterado via script DOM!');
+            
+            if (elementChanged) {
+                // Salvar o novo conteúdo em um arquivo com nome aleatório
+                const contentToSave = 'Este é o conteúdo salvo após a alteração do DOM: Texto alterado via script DOM!';
+                const fileName = saveToFileWithRandomName(contentToSave, 'txt');
+                
+                alert(`Texto alterado e salvo no arquivo: ${fileName}`);
+            }
+        });
+    </script>
+</body>
+</html>
