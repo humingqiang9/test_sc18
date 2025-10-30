@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.proto
-```
+Nothing to ignore - the added file `Get-RunningServices.ps1` is a PowerShell script source file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
