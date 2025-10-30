@@ -1,67 +1,17 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbp
-*.sln
-*.user
-*.userosscache
-*.suo
-*.vbproj*
-*.vbw
-*.cache
+# Compiled and build artifacts
+*.js
+*.pc7tq67e.js
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
 *.log
-
-# Generated/Temporary files
 *.tmp
-*.temp
-*.bak
-*.old
-*.~*
-*~
-.DS_Store
-Thumbs.db
+*.swp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Build artifacts
-*.exe
-*.dll
-*.so
-*.class
-*.jar
-*.war
-*.zip
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
