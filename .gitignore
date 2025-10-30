@@ -1,28 +1,43 @@
 ```
-# Environment and config files
-.env
-.env.local
-.env.*
-
-# User data files
-user_data_*.json
-
-# Compiled and build artifacts
-target/
-Cargo.lock
-
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+tmp.*
 
-# Editors
+# Verilog/VHDL build artifacts
+*.vcd
+*.fst
+*.ghw
+*.vvp
+*.out
+*.bin
+*.obj
+
+# Simulation and synthesis outputs
+sim/
+sim_build/
+build/
+dist/
+target/
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 ```
