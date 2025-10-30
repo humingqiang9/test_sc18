@@ -1,24 +1,27 @@
-```
-# PHP specific
-*.php~
-*.php.bak
-*.bak
+```fsharp
+# F# build artifacts
+*.dll
+*.exe
+*.pdb
+*.opt
+*.obj
+*.o
 
-# Logs and temp files
+# Dependencies
+packages/
+.nuget/
+paket-files/
+
+# Logs
 *.log
+
+# Temp files
 *.tmp
-*.swp
+*.temp
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Editor files
+.vs/
+.vshost.exe
+.userprefs
+.user
 ```
