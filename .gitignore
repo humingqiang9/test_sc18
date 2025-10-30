@@ -1,1 +1,36 @@
-Nothing to ignore - the change list contains only a source code file (.nim) and no build artifacts, dependencies, or temp files.
+```
+# Build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
