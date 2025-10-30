@@ -1,4 +1,42 @@
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Rust-specific
+**/*.rs.bk
 ```
-# Build artifacts and generated files
-*.json
-```
+
+Wait, I need to reconsider. The only file added is `ownership_demo.rs`, which is a Rust source file. Let me check if there are any build artifacts or dependency directories that would typically be associated with a Rust project that might be in the change list.
+
+Looking at the input again, there are no build artifacts, dependency directories, or temporary files in the change list - only the Rust source file `ownership_demo.rs`.
+
+Output: (empty - output nothing)
