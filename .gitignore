@@ -1,14 +1,1 @@
-```
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.bbl
-*.blg
-*.run.xml
-*.out
-```
+Nothing should be ignored since the added file 'FrBqBRHCwF.kt' is a source code file (.kt extension indicates Kotlin source code).
