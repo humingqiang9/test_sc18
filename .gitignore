@@ -1,57 +1,32 @@
-```gitignore
+```elixir
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+*.beam
+*.ez
+*.plt
+*.dump
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+deps/
+_build/
+cover/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# Logs and temp files
+*.log
+*.tmp
 
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-*.zip
-*.tar.gz
-*.whl
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
-
-# Jupyter
-.ipynb_checkpoints/
+# Elixir specific
+ebin/
+include/
+priv/
 ```
