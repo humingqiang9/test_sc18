@@ -1,4 +1,17 @@
 ```
 # Compiled and build artifacts
-*.cs
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+*.tmp
+
+# Logs and temp files
+*.log
+
+# Environment
+.env
+.env.
 ```
