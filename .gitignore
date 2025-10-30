@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'instancias.hcl' appears to be a source/configuration file that should be tracked in version control.
+Nothing to output - the change list contains only a single source code file (.lua) with no build artifacts, dependencies, or temporary files that need to be ignored.
