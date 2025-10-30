@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The added files are a Python script, an OpenCV script, and a JPG image file, which are all legitimate project files that should be tracked in version control.
+```
+# XML files generated during testing/development
+*.xml
+
+# If these are temporary/student data files, ignore them
+student*.xml
+```
