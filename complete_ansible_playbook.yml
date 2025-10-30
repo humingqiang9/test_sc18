@@ -1,0 +1,60 @@
+---
+- name: Complete example - Define variables from external file and save to random filename
+  hosts: localhost
+  gather_facts: yes
+  vars_files:
+    - vars_file.yml
+  
+  tasks:
+    - name: Define additional variables in playbook
+      set_fact:
+        current_time: "{{ ansible_date_time.iso8601 }}"
+        server_info: "{{ ansible_hostname }} - {{ ansible_distribution }} {{ ansible_distribution_version }}"
+    
+    - name: Generate random filename with timestamp
+      set_fact:
+        random_filename: "/tmp/ansible_vars_{{ 100000 | random }}_{{ ansible_date_time.epoch }}.txt"
+    
+    - name: Save all variables to file with random name
+      copy:
+        content: |
+          Application: {{ app_name }}
+          Version: {{ version }}
+          Environment: {{ environment }}
+          Database URL: {{ database_url }}
+          Current Time: {{ current_time }}
+          Server Info: {{ server_info }}
+          
+          Features:
+          {% for feature in features %}
+          - {{ feature }}
+          {% endfor %}
+          
+          Settings:
+          {% for key, value in settings.items() %}
+            {{ key }}: {{ value }}
+          {% endfor %}
+        dest: "{{ random_filename }}"
+      register: file_result
+    
+    - name: Display the name of the created file
+      debug:
+        msg: "Variables saved to file: {{ random_filename }}"
+    
+    - name: Verify file was created
+      stat:
+        path: "{{ random_filename }}"
+      register: file_stat
+    
+    - name: Confirm file exists
+      debug:
+        msg: "File {{ random_filename }} was created successfully: {{ file_stat.stat.exists }}"
+    
+    - name: Show content of the created file
+      command: cat "{{ random_filename }}"
+      register: file_content
+      changed_when: false
+    
+    - name: Display file content
+      debug:
+        var: file_content.stdout
