@@ -1,4 +1,5 @@
 ```
-# Temporary files
-tmp.*.pl
+# CI/CD
+.gitlab-ci.yml
+test_ci_config_xyz789.yml
 ```
