@@ -1,24 +1,36 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+tmp.*
+
+# Erlang/OTP specific
+.eunit/
+.coverage/
+erl_crash.dump
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+*.plt
+*.dump
+*~
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# VBA files backup
-*.bak
-*.tmp
-*.~*
+# Build artifacts
+ebin/
 ```
