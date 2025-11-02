@@ -1,16 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Julia specific
-*.jl~
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes, as they are only TypeScript source files (.ts). No build artifacts, dependencies, or temporary files are present in the changes.
