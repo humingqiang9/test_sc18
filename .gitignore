@@ -1,44 +1,43 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Docker-related
+*.dockerfile
+Dockerfile.*
+
+# Temporary and build files
+*.tmp
+*.temp
+build/
+dist/
+out/
+target/
+
+# Logs
+*.log
 
 # Environment files
 .env
 .env.local
 .env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
+*.egg-info/
 .pytest_cache/
-.julia/
-zig*/
-julia-*/
+.mypy_cache/
+.tox/
 
-# Build artifacts
-dist/
-build/
-target/
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.pyc
-*.class
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -63,25 +62,4 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Gradle
-.gradle/
-
-# Generated documentation
-docs/_build/
 ```
