@@ -1,11 +1,11 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-*.lock.hcl
+# Compiled and build artifacts
+*.php~
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
 
 # Environment
 .env
@@ -15,27 +15,6 @@
 # Logs
 *.log
 
-# Temporary files
-*.tmp
+# Backup files
 *~
-.swp
-.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-target/
-build/
-dist/
 ```
