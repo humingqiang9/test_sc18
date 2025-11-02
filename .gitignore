@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for these changes. The added files (generate_powershell_userinfo.py and ns0boyfwuh.ps1) are source code files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.ex
+```
