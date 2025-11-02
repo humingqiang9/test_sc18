@@ -1,1 +1,1 @@
-Nothing to ignore - the added file 'hello_golang.go' is a source code file and should not be added to .gitignore.
+Nothing to output - the change list contains only a Python source file (.py) which should not be ignored.
