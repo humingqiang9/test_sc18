@@ -1,73 +1,24 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.vbs
-*.vbe
-*.wsf
-*.wsc
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Office temporary files
-*.tmp
-*.temp
-~$*
-.DS_Store
-Thumbs.db
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Backup files
-*~
-*.bak
-*.old
-*.orig
-
-# Compiled files
-*.exe
-*.dll
-*.so
-*.dylib
-*.class
-*.o
-*.obj
-*.out
-
-# Distribution/Build files
-dist/
-build/
-target/
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# System files
+.DS_Store
+Thumbs.db
 ```
