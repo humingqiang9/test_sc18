@@ -1,4 +1,4 @@
 ```
-# Compiled and build artifacts
-*.v
+# GraphQL schema files are source code - no need to ignore them
+# The added .graphql files should remain in version control
 ```
