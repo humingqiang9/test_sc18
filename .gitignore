@@ -1,15 +1,10 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+# Temporary files
+*.tmp
+*.temp
+*.yaml.swp
+*.yaml.swo
+
+# Temp files like the one detected
+tmp.*
 ```
