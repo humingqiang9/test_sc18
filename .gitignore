@@ -1,41 +1,38 @@
 ```
+# Dart/Flutter
+.dart_tool/
+.packages
+build/
+*.g.dart
+*.freezed.dart
+
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+!.env.example
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
+**/logs
 
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Build artifacts
-dist/
-build/
-target/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
+```
+
+Wait, I need to reconsider. The added files are only `network_data_fetcher.dart` and `pubspec.yaml`, which are source files. There are no build artifacts, dependency directories, or temporary files in the changes. According to rule #6, if the change list contains ONLY source or config files and NO build artifacts, dependencies, or temp files, I should output an EMPTY .gitignore.
+
+```
+
 ```
