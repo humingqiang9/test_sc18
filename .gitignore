@@ -1,1 +1,3 @@
-Nothing needs to be added to .gitignore for these Lua source files.
+```
+*.xml
+```
