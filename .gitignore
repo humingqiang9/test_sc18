@@ -1,3 +1,7 @@
 ```
-fqjacajxjj.py
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_array
 ```
