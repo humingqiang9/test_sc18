@@ -1,4 +1,8 @@
 ```
-# Compiled files
-*.class
+# JSON files that appear to be temporary/api response files
+*.json
+
+# If these are API response files, they should be ignored
+api_response.json
+y54dt3qpfq.json
 ```
