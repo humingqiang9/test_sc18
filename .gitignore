@@ -1,39 +1,12 @@
-```
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Configuration and temporary files
+*.yml.swp
+*.yaml.swp
+*.tmp
 
-# Environment
+# Ansible specific
+ansible_*.retry
+
+# Environment files
 .env
 .env.local
 *.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*~
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# IDE
-.vscode/
-.idea/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
-.Python
-```
