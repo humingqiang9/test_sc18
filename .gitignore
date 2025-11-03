@@ -1,1 +1,39 @@
-(empty)
+```
+# Julia-specific ignores
+julia-*/
+*.ji
+*.so
+*.cache
+
+# Compressed files
+*.tar.gz
+*.gz
+*.zip
+
+# Data files
+*.bson
+
+# Dependencies and build artifacts
+.julia/
+build/
+dist/
+*.so
+*.ji
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
