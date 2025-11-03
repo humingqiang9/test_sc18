@@ -1,7 +1,4 @@
 ```
-# SQL query files (if they are auto-generated)
-*.sql
-
-# If this SQL file is temporary/intermediate output
-query_*.sql
+# PowerShell related
+*.ps1
 ```
