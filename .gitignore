@@ -1,32 +1,59 @@
-```elixir
-# Compiled and build artifacts
-*.beam
-*.ez
-*.plt
-*.dump
+```
+# Terraform specific ignores
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
-# Dependencies
-deps/
-_build/
-cover/
+# Dependencies and build artifacts
+node_modules/
+vendor/
+dist/
+build/
+target/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz
 
-# Environment
+# Environment and configuration
 .env
 .env.local
 .env.*
+.venv/
+venv/
+.envrc
 
-# Editors
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Elixir specific
-ebin/
-include/
-priv/
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+.pytest_cache/
+.mypy_cache/
 ```
