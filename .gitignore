@@ -1,20 +1,4 @@
 ```
-# Compiled and build artifacts
-*.php~
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Backup files
-*~
+# Compiled files
+*.class
 ```
