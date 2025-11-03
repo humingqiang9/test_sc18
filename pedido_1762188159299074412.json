@@ -1,0 +1,48 @@
+{
+  "pedido": {
+    "id": "PED-2023-001",
+    "data": "2023-10-15",
+    "cliente": {
+      "id": 12345,
+      "nome": "João Silva",
+      "email": "joao.silva@email.com",
+      "endereco": {
+        "rua": "Rua Principal",
+        "numero": "123",
+        "bairro": "Centro",
+        "cidade": "São Paulo",
+        "estado": "SP",
+        "cep": "01001-000"
+      }
+    },
+    "itens": [
+      {
+        "id": 67890,
+        "produto": {
+          "nome": "Notebook Dell Inspiron",
+          "categoria": "Eletrônicos",
+          "preco_unitario": 3499.99
+        },
+        "quantidade": 1,
+        "subtotal": 3499.99
+      },
+      {
+        "id": 67891,
+        "produto": {
+          "nome": "Mouse sem fio Logitech",
+          "categoria": "Acessórios",
+          "preco_unitario": 129.99
+        },
+        "quantidade": 2,
+        "subtotal": 259.98
+      }
+    ],
+    "total": 3759.97,
+    "status": "processando",
+    "forma_pagamento": {
+      "tipo": "cartao_credito",
+      "parcelas": 3,
+      "valor_parcela": 1253.32
+    }
+  }
+}
