@@ -1,26 +1,74 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.exe
+*.dll
+*.so
 *.o
 *.obj
+*.out
+*.class
+*.pyc
+__pycache__/
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.jar
+*.war
+*.ear
+*.class
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.
+.envrc
+*.env
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
+*.bak
+*.backup
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# Build directories
+dist/
+build/
+target/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+Icon?
 ```
