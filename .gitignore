@@ -1,34 +1,25 @@
 ```
+# Dependencies
+node_modules/
+
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-
 # Editor/IDE
 .vscode/
 .idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+*.swp
+*.swo
+*.tmp
 
 # Build artifacts
 dist/
 build/
-target/
-*.pyc
-*.class
 *.o
 *.obj
 *.exe
@@ -37,14 +28,27 @@ target/
 *.a
 *.out
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+!.git/
 
 # Compressed files
 *.zip
@@ -69,4 +73,150 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
+# C/C++
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Go
+*.o
+*.so
+*.a
+*.out
+*.test
+*.prof
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+.coverage
+.jruby_cache/
+.ruby-version
+.rvmrc
+.gemrc
+*.gemspec
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+.next/
+.nuxt/
+.vuepress/dist
+.cache
+.static
+.nyc_output
+
+# Rust
+target/
+Cargo.lock
+
+# Zig
+zig-cache/
+zig-out/
+
+# Julia
+julia-*/
+
+# Elixir
+*.beam
+*.ez
+.beam
+.elixir_ls/
+.coverage
+.erlang.cookie
+
+# PHP
+vendor/
+composer.lock
+.php_cs
+.php_cs.cache
+
+# C#
+*.sln
+*.csproj
+*.user
+*.userosscache
+*.suo
+*.cache
+*.VC.db
+*.VC.VC.opendb
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]ogs/
+[Tt]est[Rr]esult/
+[Tt]est[Rr]esults/
+*.ilk
+*.meta
+*.pidb
+*.svclog
+*.sbr
+*.cache
+*.cod
+*.da
+*.nd
+*.pd
+*.pgc
+*.pgd
+*.rsp
+*.srf
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_i.c
+*_p.c
+*_h.h
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+*.userprefs
+*.docstates
+.vs/
+.vscode/
 ```
