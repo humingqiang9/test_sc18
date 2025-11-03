@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.r
-```
+Nothing to ignore - the change list contains only a source code file (.R file) and no build artifacts, dependencies, or temporary files.
