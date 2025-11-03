@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `square_function_0.fs` appears to be a source code file (F# script file) which should not be ignored.
+Nothing to output - the added files are both Python source files (.py) which should not be ignored.
