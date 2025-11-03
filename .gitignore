@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are legitimate project files that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The added file `LRuKRCVhoD.lua` is a source code file that should be tracked in version control.
