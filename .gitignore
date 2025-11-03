@@ -1,4 +1,1 @@
-```
-# GraphQL files
-*.graphql
-```
+Nothing needs to be added to the .gitignore for this change list. The added file 'FcZr0rnw.swift' is a source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files to ignore.
