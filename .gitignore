@@ -1,20 +1,45 @@
 ```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # System files
 .DS_Store
 Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
 *.log
-
-# Temporary files
 *.tmp
-*.swp
-*.swo
 
 # Compressed files
 *.zip
@@ -39,7 +64,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# This appears to be a domain/file that should not be tracked
-hubj67g643.ml
 ```
