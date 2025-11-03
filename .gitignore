@@ -1,4 +1,31 @@
 ```
-# Configuration files
-*.toml
+# Compiled and build artifacts
+*.cr~
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+.crystal/
+.sass-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Crystal-specific
+.repl_history
+.cr/
 ```
