@@ -1,36 +1,7 @@
 ```
-# Build artifacts
+# Compiled and build artifacts
+*.asm
 *.o
 *.obj
 *.out
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.cargo/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
