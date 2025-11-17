@@ -1,28 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-lib/
-deps/
-.sass-cache/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+Makefile_*
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Crystal-specific
-.crystal/
+# Logs
+*.log
 ```
