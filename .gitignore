@@ -1,3 +1,1 @@
-```
-*.txt
-```
+Nothing should be ignored based on the provided file changes. The added file `math_pkg_3fed556dd19724e3.adb` appears to be a source code file (Ada source file) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
