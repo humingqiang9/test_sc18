@@ -1,13 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-*.swp
-```
+(user_orders_b8015a8d.graphql is a source file, not a build artifact or temporary file)
