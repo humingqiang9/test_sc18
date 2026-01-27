@@ -1,0 +1,20 @@
+query GetUserWithOrders {
+  user(id: "user_id_here") {
+    id
+    name
+    email
+    orders {
+      id
+      orderNumber
+      status
+      totalAmount
+      createdAt
+      items {
+        productId
+        productName
+        quantity
+        price
+      }
+    }
+  }
+}
