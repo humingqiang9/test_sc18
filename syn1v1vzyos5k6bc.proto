@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package profile;
+
+// Profile сообщение для представления профиля пользователя
+message Profile {
+  string user_id = 1;
+  string email = 2;
+  string first_name = 3;
+  string last_name = 4;
+  int32 age = 5;
+  string avatar_url = 6;
+  bool is_verified = 7;
+  string bio = 8;
+  repeated string interests = 9;
+  int64 created_at = 10;
+  int64 updated_at = 11;
+}
+
+// ProfileResponse — ответ с профилем пользователя
+message ProfileResponse {
+  Profile profile = 1;
+  string status = 2;
+  string message = 3;
+}
+
+// SaveProfileRequest — запрос на сохранение профиля
+message SaveProfileRequest {
+  Profile profile = 1;
+}
+
+// SaveProfileResponse — ответ на сохранение профиля
+message SaveProfileResponse {
+  Profile profile = 1;
+  string status = 2;
+  string message = 3;
+}
+
+// ProfileService — сервис для работы с профилями
+service ProfileService {
+  // GetProfile — получение профиля по ID пользователя
+  rpc GetProfile(GetProfileRequest) returns (ProfileResponse);
+  
+  // SaveProfile — сохранение или обновление профиля
+  rpc SaveProfile(SaveProfileRequest) returns (SaveProfileResponse);
+}
+
+// GetProfileRequest — запрос для получения профиля
+message GetProfileRequest {
+  string user_id = 1;
+}
