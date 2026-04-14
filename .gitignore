@@ -1,1 +1,1 @@
-Nothing should be ignored since the only added file is `hello_world.adb` which is a source code file.
+Nothing needs to be added to the .gitignore file for this change list, as it only contains a Scala source file (.scala) which is a source code file that should not be ignored.
