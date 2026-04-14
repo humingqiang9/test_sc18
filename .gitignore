@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.lua) without any build artifacts, dependencies, or temporary files.
+Nothing should be ignored since the only added file is a Solidity source code file (.sol) which is not a build artifact, dependency, or temporary file.
