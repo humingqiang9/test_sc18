@@ -1,0 +1,65 @@
+{
+  "julia_code": "\n# C\u00f3digo Julia para criar array multidimensional e salvar\nusing Random\n\n# Gerar nome de arquivo aleat\u00f3rio\nrandom_name = join(rand(['a':'z'; '0':'9'], 10)) * \".json\"\n\n# Criar array multidimensional 3x4x2\narray_multidimensional = reshape(collect(1:24), 2, 4, 3)\n\n# Exibir o array\nprintln(\"Array multidimensional criado:\")\nprintln(array_multidimensional)\nprintln(\"Dimens\u00f5es: \", size(array_multidimensional))\n\n# Para salvar em arquivo, usamos JSON.jl ou JLD2.jl\n# Exemplo com JSON:\n# using Pkg; Pkg.add(\"JSON\")\n# using JSON\n# open(random_name, \"w\") do io\n#     JSON.print(io, array_multidimensional)\n# end\n\nprintln(\"\\nArquivo seria salvo como: \", random_name)\n",
+  "array": [
+    [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    [
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    [
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        23,
+        24
+      ]
+    ]
+  ],
+  "dimensions": [
+    3,
+    4,
+    2
+  ],
+  "filename": "vzwnb4uc0l.json"
+}

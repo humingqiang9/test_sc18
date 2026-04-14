@@ -1,5 +1,22 @@
-(button-style-2847.css is a source file, so no ignores needed)
+```
+# Temporary files
+*.tmp
+*.temp
 
-```css
+# Environment files
+.env
+.env.local
+*.env.*
 
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
