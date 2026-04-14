@@ -1,0 +1,21 @@
+# Use an official Python runtime as a parent image
+FROM python:3.11-slim
+
+# Set the working directory in the container
+WORKDIR /app
+
+# Copy the Flask application file into the container
+COPY flask_app_7890.py .
+
+# Install Flask
+RUN pip install --no-cache-dir flask
+
+# Expose port 5000 to the outside world
+EXPOSE 5000
+
+# Set environment variables
+ENV FLASK_APP=flask_app_7890.py
+ENV FLASK_ENV=production
+
+# Run the application
+CMD ["python", "flask_app_7890.py"]
