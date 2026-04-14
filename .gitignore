@@ -1,5 +1,1 @@
-(auth.service.ts is a source file, so no .gitignore rules needed)
-
-```gitignore
-
-```
+(linear_model_8b6b35ad.py is a source file, so it should not be added to .gitignore)
