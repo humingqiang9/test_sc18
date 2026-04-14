@@ -1,7 +1,1 @@
-```
-# Temporary/perl files
-*.pl~
-*.plx~
-*.pm~
-*.t~
-```
+Nothing should be ignored since only a Scala source file was added and no build artifacts, dependencies, or temporary files were included in the changes.
